@@ -1,0 +1,286 @@
+* {
+    box-sizing: border-box;
+}
+
+
+:root {
+    --navy: #00356E;
+    --gray: #CACACA;
+    --green: #5DA709;
+    --green-dark: #366600;
+    --red: #C80811;
+    --yellow: #FFB43B;
+    --page: #E7E7E7;
+    --card: #FFFFFF;
+    --soft: #F4F5F7;
+    --text: #1F2937;
+    --muted: #4B5563;
+}
+
+
+body {
+    margin: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.5;
+    color: var(--text);
+    background: var(--page);
+}
+
+
+:where(a, button):focus-visible {
+    outline: 3px solid var(--navy);
+    outline-offset: 2px;
+}
+
+
+body:has(#filter-all:checked) .sidebar label[for="filter-all"],
+body:has(#filter-casa:checked) .sidebar label[for="filter-casa"],
+body:has(#filter-primary:checked) .sidebar label[for="filter-primary"],
+body:has(#filter-intermediate:checked) .sidebar label[for="filter-intermediate"],
+body:has(#filter-jhs:checked) .sidebar label[for="filter-jhs"],
+body:has(#filter-shs:checked) .sidebar label[for="filter-shs"] {
+    background: var(--page);
+    box-shadow: inset 4px 0 0 var(--yellow);
+}
+
+
+body:has(#filter-all:checked) .sidebar label[for="filter-all"] svg,
+body:has(#filter-all:checked) .sidebar label[for="filter-all"] span,
+body:has(#filter-casa:checked) .sidebar label[for="filter-casa"] svg,
+body:has(#filter-casa:checked) .sidebar label[for="filter-casa"] span,
+body:has(#filter-primary:checked) .sidebar label[for="filter-primary"] svg,
+body:has(#filter-primary:checked) .sidebar label[for="filter-primary"] span,
+body:has(#filter-intermediate:checked) .sidebar label[for="filter-intermediate"] svg,
+body:has(#filter-intermediate:checked) .sidebar label[for="filter-intermediate"] span,
+body:has(#filter-jhs:checked) .sidebar label[for="filter-jhs"] svg,
+body:has(#filter-jhs:checked) .sidebar label[for="filter-jhs"] span,
+body:has(#filter-shs:checked) .sidebar label[for="filter-shs"] svg,
+body:has(#filter-shs:checked) .sidebar label[for="filter-shs"] span {
+    color: var(--navy);
+}
+
+
+.page {
+    margin-left: 92px;
+    padding: 94px 24px 36px;
+}
+
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--gray);
+    border-left: 4px solid var(--navy);
+    padding: 14px 18px;
+    margin-bottom: 12px;
+}
+
+
+.school-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+.page-header h1 {
+    margin: 0 0 2px;
+    font-size: 1.25rem;
+    line-height: 1.25;
+    color: var(--navy);
+}
+
+
+.page-header p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--muted);
+}
+
+
+.filter-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+
+.filter-btn {
+    display: inline-block;
+    padding: 7px 13px;
+    background: var(--card);
+    border: 1px solid var(--gray);
+    color: var(--navy);
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+}
+
+
+.filter-btn:hover {
+    background: var(--soft);
+}
+
+
+#filter-all:focus-visible ~ .filter-bar label[for="filter-all"],
+#filter-casa:focus-visible ~ .filter-bar label[for="filter-casa"],
+#filter-primary:focus-visible ~ .filter-bar label[for="filter-primary"],
+#filter-intermediate:focus-visible ~ .filter-bar label[for="filter-intermediate"],
+#filter-jhs:focus-visible ~ .filter-bar label[for="filter-jhs"],
+#filter-shs:focus-visible ~ .filter-bar label[for="filter-shs"] {
+    outline: 3px solid var(--navy);
+    outline-offset: 2px;
+}
+
+
+#filter-all:checked ~ .filter-bar label[for="filter-all"],
+#filter-casa:checked ~ .filter-bar label[for="filter-casa"],
+#filter-primary:checked ~ .filter-bar label[for="filter-primary"],
+#filter-intermediate:checked ~ .filter-bar label[for="filter-intermediate"],
+#filter-jhs:checked ~ .filter-bar label[for="filter-jhs"],
+#filter-shs:checked ~ .filter-bar label[for="filter-shs"] {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #ffffff;
+}
+
+
+#filter-casa:checked ~ .programs .program-card:not(.casa),
+#filter-primary:checked ~ .programs .program-card:not(.primary),
+#filter-intermediate:checked ~ .programs .program-card:not(.intermediate),
+#filter-jhs:checked ~ .programs .program-card:not(.jhs),
+#filter-shs:checked ~ .programs .program-card:not(.shs) {
+    display: none;
+}
+
+
+.programs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    align-items: start;
+}
+
+
+.program-card {
+    display: grid;
+    grid-template-columns: 168px 1fr;
+    gap: 14px;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--gray);
+    padding: 12px;
+}
+
+
+.program-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: var(--soft);
+}
+
+
+.program-info h2 {
+    margin: 0 0 4px;
+    font-size: 1.02rem;
+    line-height: 1.2;
+    color: var(--navy);
+}
+
+
+.program-grades {
+    margin: 0 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--gray);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+
+.program-desc {
+    margin: 0 0 8px;
+    font-size: 0.84rem;
+    line-height: 1.45;
+    color: var(--text);
+}
+
+
+.program-focus {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--navy);
+}
+
+
+@media (max-width: 960px) {
+    .programs {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 760px) {
+    .topbar {
+        padding: 0 14px 0 80px;
+    }
+
+
+    .sidebar {
+        width: 68px;
+    }
+
+
+    .nav-item {
+        min-height: 64px;
+        font-size: 0.65rem;
+    }
+
+
+    .nav-item svg {
+        width: 22px;
+        height: 22px;
+    }
+
+
+    .page {
+        margin-left: 68px;
+        padding: 90px 14px 30px;
+    }
+
+
+    .page-header {
+        padding: 12px 14px;
+    }
+}
+
+
+@media (max-width: 520px) {
+    .program-card {
+        grid-template-columns: 1fr;
+    }
+
+
+    .program-photo {
+        max-width: 220px;
+    }
+}

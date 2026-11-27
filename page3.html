@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Start your OBMC Las Piñas enrollment application.">
+    <title>OBMC WEBSITE | ENROLL</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --obmc-blue: #00356E;
+            --obmc-green-dark: #5DA709;
+            --obmc-gold: #eb1e88;
+            --obmc-cream: #f7e5b0;
+        }
+
+
+        body {
+            color: #23332c;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+        }
+
+        .hero {
+            padding: 4.5rem 0 5.5rem;
+            background:
+                radial-gradient(ellipse at 85% 15%, rgba(232, 173, 74, .22), transparent 35%),
+                var(--obmc-blue);
+            color: #fff;
+        }
+
+
+        .eyebrow {
+            color: var(--obmc-gold);
+            font-size: .78rem;
+            font-weight: 700;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+
+
+        .hero h1 {
+            max-width: 700px;
+            font-size: clamp(2.4rem, 6vw, 4.4rem);
+            font-weight: 750;
+            letter-spacing: -.04em;
+        }
+
+
+        .hero p {
+            max-width: 580px;
+            color: rgba(255, 255, 255, .78);
+            font-size: 1.05rem;
+        }
+
+
+        .form-wrap {
+            margin-top: -2.25rem;
+            padding-bottom: 4rem;
+        }
+
+
+        .enrollment-card {
+            border: 0;
+            border-radius: 1rem;
+            box-shadow: 0 1rem 3rem rgba(22, 43, 33, .1);
+        }
+
+
+        .section-heading {
+            color: var(--obmc-green-dark);
+            font-size: 1.05rem;
+            font-weight: 750;
+        }
+
+
+        .section-heading::before {
+            display: inline-block;
+            width: .45rem;
+            height: .45rem;
+            margin: 0 .6rem .12rem 0;
+            border-radius: 50%;
+            background: var(--obmc-gold);
+            content: "";
+        }
+
+
+        .form-label {
+            font-size: .9rem;
+            font-weight: 600;
+        }
+
+
+        .form-control,
+        .form-select {
+            min-height: 3rem;
+            border-color: #d9dfd9;
+            border-radius: .55rem;
+        }
+
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--obmc-blue);
+            box-shadow: 0 0 0 .2rem rgba(23, 75, 58, .14);
+        }
+
+
+        .btn-obmc {
+            min-height: 3.2rem;
+            padding-inline: 1.5rem;
+            border: 0;
+            border-radius: .55rem;
+            background: var(--obmc-blue);
+            color: #fff;
+            font-weight: 700;
+        }
+
+
+        .btn-obmc:hover,
+        .btn-obmc:focus {
+            background: var(--obmc-green-dark);
+            color: #fff;
+        }
+
+
+        footer {
+            color: #66746d;
+            font-size: .85rem;
+        }
+
+
+        @media (max-width: 575.98px) {
+            .hero {
+                padding: 3.25rem 0 4.5rem;
+            }
+
+
+            .enrollment-card .card-body {
+                padding: 1.35rem !important;
+            }
+        }
+
+    .navbar {
+    background-color: rgb(251, 235, 173);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 8px solid #05556d;
+        }
+        .navbar .nav-link {
+    font-size: 1.50rem;
+        }
+        .navbar .navbar-brand,
+        .navbar .nav-link,
+        .navbar .nav-link.active,
+        .navbar .nav-link.show {
+            color: #002246;
+        }
+    </style>
+</head>
+
+ <header class="topbar">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light px-3">
+      <div class="container-fluid">
+        
+        <a class="navbar-brand brand" href="index.html">
+          <img src="obmclogo.png" alt="Operation Brotherhood Montessori Center" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#obmcNavbar" aria-controls="obmcNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="obmcNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center top-actions">
+            
+            <li class="nav-item">
+              <a class="nav-link" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;" href="page4.html">Contact Us</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle user-menu" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"  style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+                MORE
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="moreDropdown">
+                <li><a class="dropdown-item" href="page5.html">About the Group Members</a></li>
+                <li><a class="dropdown-item" href="page2.html">Offered Courses</a></li>
+                <li><a class="dropdown-item" href="page3.html">Enroll Now</a></li>
+              </ul>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <span class="eyebrow">Enrollment Application</span>
+            <h1 class="mt-3 mb-3">A bright beginning of learning starts here</h1>
+            <p class="mb-0">Our Junior High School Program supports the emotional, psychological, and social transformation of students from ages 13 to 16 as they prepare for adult responsibilities. The curriculum focuses on strengthening critical skills like problem-solving, collaboration, and communication by harnessing their creative energies as they begin to seek economic independence.</p>
+        </div>
+    </header>
+
+
+    <main id="enroll" class="form-wrap">
+        <div class="container">
+            <div class="card enrollment-card">
+                <div class="card-body p-4 p-md-5">
+                    <div class="mb-4">
+                        <h2 class="h3 fw-bold mb-2">Enroll at OBMC LP</h2>
+                        <p class="text-secondary mb-0">Complete the form below to begin your inquiry. Fields marked <span class="text-danger">*</span> are required.</p>
+                    </div>
+
+
+                    <form id="enrollment-form">
+                        <fieldset class="mb-4">
+                            <legend class="section-heading mb-3">Student information</legend>
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <label class="form-label" for="first-name">First name <span class="text-danger">*</span></label>
+                                    <input class="form-control" id="first-name" name="firstName" autocomplete="given-name" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label" for="middle-name">Middle name</label>
+                                    <input class="form-control" id="middle-name" name="middleName" autocomplete="additional-name">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label" for="last-name">Last name <span class="text-danger">*</span></label>
+                                    <input class="form-control" id="last-name" name="lastName" autocomplete="family-name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="birth-date">Date of birth <span class="text-danger">*</span></label>
+                                    <input class="form-control" id="birth-date" name="birthDate" type="date" autocomplete="bday" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="grade-level">Applying for <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="grade-level" name="gradeLevel" required>
+                                        <option value="" selected disabled>Select a level</option>
+                                        <optgroup label="Casa">
+                                            <option>Casa 1</option>
+                                            <option>Casa 2</option>
+                                            <option>Casa 3</option>
+                                        </optgroup>
+                                        <optgroup label="Grade School">
+                                            <option>Grade 1</option>
+                                            <option>Grade 2</option>
+                                            <option>Grade 3</option>
+                                            <option>Grade 4</option>
+                                            <option>Grade 5</option>
+                                            <option>Grade 6</option>
+                                        </optgroup>
+                                        <optgroup label="Junior High School">
+                                            <option>Grade 7</option>
+                                            <option>Grade 8</option>
+                                            <option>Grade 9</option>
+                                            <option>Grade 10</option>
+                                        </optgroup>
+                                        <optgroup label="Senior High School">
+                                            <option>Grade 11</option>
+                                            <option>Grade 12</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="previous-school">Previous school <span class="text-secondary fw-normal">(if applicable)</span></label>
+                                    <input class="form-control" id="previous-school" name="previousSchool" autocomplete="organization">
+                                </div>
+                            </div>
+                        </fieldset>
+
+
+                        <fieldset class="mb-4">
+                            <legend class="section-heading mb-3">Parent or guardian contact</legend>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="guardian-name">Parent/guardian full name <span class="text-danger">*</span></label>
+                                    <input class="form-control" id="guardian-name" name="guardianName" autocomplete="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="relationship">Relationship to student <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="relationship" name="relationship" required>
+                                        <option value="" selected disabled>Select relationship</option>
+                                        <option>Parent</option>
+                                        <option>Guardian</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="email">Email address <span class="text-danger">*</span></label>
+                                    <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="phone">Mobile number <span class="text-danger">*</span></label>
+                                    <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 09XX XXX XXXX" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="address">Home address <span class="text-danger">*</span></label>
+                                    <textarea class="form-control" id="address" name="address" rows="2" autocomplete="street-address" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="message">Questions or additional information <span class="text-secondary fw-normal">(optional)</span></label>
+                                    <textarea class="form-control" id="message" name="message" rows="3" placeholder="How can our admissions team help?"></textarea>
+                                </div>
+                            </div>
+                        </fieldset>
+
+
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" id="consent" name="consent" type="checkbox" required>
+                            <label class="form-check-label small" for="consent">I agree that OBMC Las Piñas may use these details to contact me about this enrollment inquiry. <span class="text-danger">*</span></label>
+                        </div>
+
+
+                        <button class="btn btn-obmc w-100 w-sm-auto" type="submit">Submit enrollment inquiry</button>
+                        <p class="small text-secondary mt-3 mb-0">Submitting this form starts an inquiry and does not guarantee enrollment.</p>
+                    </form>
+                </div>
+            </div>
+            <footer class="text-center pt-4">OB Montessori Center · Las Piñas</footer>
+        </div>
+    </main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
